@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planchet-box-mcp"
+version = "0.1.0"
+description = "MCP server for the Planchet Box — a self-serve vending machine for TAP planchets (Darkstar Distribution prototype): stock a box, dispense against signed receipts, meter distributions on a hash-chained box ledger, and account the host's 10% share."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Two Dollar Shelf" }]
+keywords = ["mcp", "model-context-protocol", "tap", "tally", "planchet", "distribution", "ai-agents"]
+dependencies = []
+
+[project.scripts]
+planchet-box-mcp = "planchet_box_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/CatfishOteil/planchet-box-mcp"
+Repository = "https://github.com/CatfishOteil/planchet-box-mcp"
+
+[tool.setuptools]
+py-modules = ["planchet_box", "planchet_box_mcp"]
