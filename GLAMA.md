@@ -1,4 +1,4 @@
-# Glama listing — Planchet Box MCP
+# Glama listing — the Weir MCP (filed Dec 20, 2026 as "Planchet Box MCP"; server renamed to the Weir Dec 29, 2026)
 
 ## Listing description (exact text, 343 characters)
 
