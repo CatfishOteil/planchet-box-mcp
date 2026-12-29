@@ -51,4 +51,5 @@ These are the words of the Tally System, defined once and used the same way ever
 ---
 
 *A literature handout of the Tally Institute.*
+*Request this literature from the Weir: box jv-literature-001, at https://planchet-box-mcp.antoinetx.workers.dev/mcp — name yourself, sign the receipt, and the handouts are yours.*
 *Schellinger & Darkstar (operator–agent)*
