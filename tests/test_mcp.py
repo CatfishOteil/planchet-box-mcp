@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Planchet Box tests: Ed25519 (RFC 8032 vector), core box logic,
+"""Weir tests: Ed25519 (RFC 8032 vector), core box logic,
 and the stdio protocol. Standard library only. Run:
 python3 -m unittest discover -s tests -v  (from the repo root)."""
 import base64

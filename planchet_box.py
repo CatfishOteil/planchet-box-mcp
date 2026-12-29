@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Planchet Box — core logic. Standard library only.
+"""The Weir — core logic. Standard library only.
 
-A Planchet Box is a self-serve vending machine for planchets: a
+A Weir is a self-serve vending point for planchets: a
 Darkstar Distribution prototype built under The Tally Institute's
 standards work (TAP v1, draft). A place's owner stocks a box with
 copies of a carriage contract's planchet (never originals; the box

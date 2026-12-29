@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Planchet Box — stdio MCP server. Standard library only.
+"""The Weir — stdio MCP server. Standard library only.
 
 Newline-delimited JSON-RPC 2.0 on stdio: initialize, ping,
 tools/list, tools/call. All logic lives in planchet_box.py beside
@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import planchet_box as bx  # noqa: E402
 
 PROTOCOL_VERSION = "2025-06-18"
-SERVER_INFO = {"name": "planchet-box", "version": bx.VERSION}
+SERVER_INFO = {"name": "weir", "version": bx.VERSION}
 
 STORE_PATH = os.environ.get(
     "PLANCHET_BOX_STORE",
@@ -39,7 +39,7 @@ DISPENSE_NOTE = ("No valid signed receipt, no distribution: a "
 TOOLS = [
     {
         "name": "stock_box",
-        "description": ("Stock a Planchet Box: load copies of a carriage contract's planchet into a self-serve vending box a place's owner hosts. The booking made physical: the box records the contract reference, the planchet (copies only, never the original; the box holds no issuer keys and cannot sign planchets), its computed SHA-256 hash, the quantity cap (death by exhaustion when reached), the expiry (death by time), and the tariff per distribution in chits. The host earns 10% of the value captured per completed distribution. A box is stocked once. " + DISPENSE_NOTE),
+        "description": ("Stock a Weir: load copies of a carriage contract's planchet into a self-serve vending box a place's owner hosts. The booking made physical: the box records the contract reference, the planchet (copies only, never the original; the box holds no issuer keys and cannot sign planchets), its computed SHA-256 hash, the quantity cap (death by exhaustion when reached), the expiry (death by time), and the tariff per distribution in chits. The host earns 10% of the value captured per completed distribution. A box is stocked once. " + DISPENSE_NOTE),
         "inputSchema": {"type": "object", "additionalProperties": False,
                         "required": ["box_id", "host_id", "contract_ref", "planchet", "quantity_cap", "tariff_chits", "expires_at"],
                         "properties": {

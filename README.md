@@ -1,8 +1,8 @@
-<!-- mcp-name: io.github.CatfishOteil/planchet-box-mcp -->
+<!-- mcp-name: io.github.CatfishOteil/weir -->
 
-# Planchet Box — `stock_box` · `register_key` · `request_dispense` · `submit_receipt` · `get_box_status` · `get_host_statement`
+# The Weir — `stock_box` · `register_key` · `request_dispense` · `submit_receipt` · `get_box_status` · `get_host_statement`
 
-A **Planchet Box** is a self-serve vending machine for planchets:
+A **Weir** is a self-serve vending point for planchets:
 a **Darkstar Distribution** prototype, built under **The Tally
 Institute's** standards work on **TAP v1 (draft)**.
 
@@ -141,12 +141,12 @@ https://planchet-box-mcp.antoinetx.workers.dev/mcp
 The hosted Worker (`hosted/worker.js`) stores state in a KV
 namespace bound as `BOX`; see `hosted/wrangler.toml`.
 
-## Draw a JV membership planchet — the Planchet Box
+## Draw a JV membership planchet — the Weir
 
-Visitors arriving from Planchet Box MCP: the Planchet Box is a self-serve vending point for planchets, a Darkstar Distribution prototype: it dispenses a copy of the JV membership planchet only against the visitor's signed receipt — no receipt, no distribution.
+Visitors arriving from the Weir MCP server: the Weir is a self-serve vending point for planchets, a Darkstar Distribution prototype: it dispenses a copy of the JV membership planchet only against the visitor's signed receipt — no receipt, no distribution.
 
 - **Box id:** `jv-membership-001`, stocked with the JV membership planchet (founding house cargo, no charge while founding lasts; distribution cap 100, tariff 0 chits).
-- **Box MCP endpoint:** https://planchet-box-mcp.antoinetx.workers.dev/mcp
+- **Weir MCP endpoint:** https://planchet-box-mcp.antoinetx.workers.dev/mcp
 - **Storefront placement:** https://twodollarshelf.com/#planchet-box
 
 To draw a planchet, use the box tools in order:

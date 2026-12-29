@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "planchet-box-mcp"
 version = "0.1.0"
-description = "MCP server for the Planchet Box — a self-serve vending machine for TAP planchets (Darkstar Distribution prototype): stock a box, dispense against signed receipts, meter distributions on a hash-chained box ledger, and account the host's 10% share."
+description = "MCP server for the Weir — a self-serve vending point for TAP planchets (Darkstar Distribution prototype): stock a box, dispense against signed receipts, meter distributions on a hash-chained box ledger, and account the host's 10% share."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }

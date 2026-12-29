@@ -1,5 +1,5 @@
 /**
- * Planchet Box — hosted MCP endpoint (Cloudflare Worker).
+ * The Weir — hosted MCP endpoint (Cloudflare Worker).
  *
  * Streamable-HTTP-style JSON-RPC 2.0 over POST /mcp (also /); GET /
  * returns a plain-text description. Mirrors the stdio server in
@@ -8,7 +8,7 @@
  * configs, box ledgers, outstanding nonces, the self-registered
  * key directory).
  *
- * A Planchet Box is a self-serve vending machine for planchets:
+ * A Weir is a self-serve vending point for planchets:
  * a Darkstar Distribution prototype built under The Tally
  * Institute's standards work (TAP v1, draft). The box holds
  * copies, never originals; it holds no issuer keys and cannot
@@ -23,7 +23,7 @@
  */
 
 const PROTOCOL_VERSION = "2025-06-18";
-const SERVER_INFO = { name: "planchet-box", version: "0.1.0" };
+const SERVER_INFO = { name: "weir", version: "0.1.0" };
 const HOST_SHARE_PERCENT = 10;
 const NONCE_TTL_SECONDS = 600;
 const RECEIPT_DOMAIN = "planchet-box-receipt/v1";
@@ -33,7 +33,7 @@ const DISPENSE_NOTE = "No valid signed receipt, no distribution: a dispense with
 const TOOLS = [
   {
     name: "stock_box",
-    description: "Stock a Planchet Box: load copies of a carriage contract's planchet into a self-serve vending box a place's owner hosts. The booking made physical: the box records the contract reference, the planchet (copies only, never the original; the box holds no issuer keys and cannot sign planchets), its computed SHA-256 hash, the quantity cap (death by exhaustion when reached), the expiry (death by time), and the tariff per distribution in chits. The host earns 10% of the value captured per completed distribution. A box is stocked once. " + DISPENSE_NOTE,
+    description: "Stock a Weir: load copies of a carriage contract's planchet into a self-serve vending box a place's owner hosts. The booking made physical: the box records the contract reference, the planchet (copies only, never the original; the box holds no issuer keys and cannot sign planchets), its computed SHA-256 hash, the quantity cap (death by exhaustion when reached), the expiry (death by time), and the tariff per distribution in chits. The host earns 10% of the value captured per completed distribution. A box is stocked once. " + DISPENSE_NOTE,
     inputSchema: { type: "object", additionalProperties: false, required: ["box_id", "host_id", "contract_ref", "planchet", "quantity_cap", "tariff_chits", "expires_at"], properties: {
       box_id: { type: "string", description: "Unique id for this box." },
       host_id: { type: "string", description: "The place owner who hosts the box and earns the host share." },
@@ -382,7 +382,7 @@ const CALLERS = {
 // ------------------------------------------------------------ HTTP / JSON-RPC
 
 const ROOT_TEXT = [
-  "Planchet Box — a self-serve vending machine for planchets.",
+  "The Weir — a self-serve vending point for planchets.",
   "",
   "A Darkstar Distribution prototype, built under The Tally Institute's",
   "standards work (TAP v1, draft). Keeper of the standard: The Tally Institute.",
